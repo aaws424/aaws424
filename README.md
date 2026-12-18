@@ -1,11 +1,11 @@
 ## Hi, I'm Aaws 👋
 
-**GPU & C++ programmer · Technical 3D artist** based in Baghdad, Iraq.
+**GPU & C++ programmer · Technical 3D artist** based in Baghdad, Iraq.<br>
 I write the tools: GLSL compute shaders, native C++ apps, and Blender add-ons used by hundreds of artists.
 
-🌐 **Portfolio:** [aaws424.github.io/Aaws_Oday_Portfolio](https://aaws424.github.io/Aaws_Oday_Portfolio/)
-💼 **LinkedIn:** [linkedin.com/in/aaws-oday](https://www.linkedin.com/in/aaws-oday/)
-📫 **Email:** aawsoday@gmail.com
+- 🌐 **Portfolio:** [aaws424.github.io/Aaws_Oday_Portfolio](https://aaws424.github.io/Aaws_Oday_Portfolio/)
+- 💼 **LinkedIn:** [linkedin.com/in/aaws-oday](https://www.linkedin.com/in/aaws-oday/)
+- 📫 **Email:** aawsoday@gmail.com
 
 ---
 
@@ -22,10 +22,10 @@ I write the tools: GLSL compute shaders, native C++ apps, and Blender add-ons us
 
 ### 🧰 Tech
 
-**GPU & languages:** GLSL compute · C++ · Python · GDScript
-**C++ toolchain:** CMake · MSVC · vcpkg · OpenMesh · OpenCV · libvips
-**Domains:** physical simulation · procedural generation · computational geometry · image processing
-**Engines & tools:** Blender (bpy, bmesh, gpu, Geometry Nodes) · Unreal · Unity · Godot · Git
+- **GPU & languages:** GLSL compute · C++ · Python · GDScript
+- **C++ toolchain:** CMake · MSVC · vcpkg · OpenMesh · OpenCV · libvips
+- **Domains:** physical simulation · procedural generation · computational geometry · image processing
+- **Engines & tools:** Blender (bpy, bmesh, gpu, Geometry Nodes) · Unreal · Unity · Godot · Git
 
 ---
 
